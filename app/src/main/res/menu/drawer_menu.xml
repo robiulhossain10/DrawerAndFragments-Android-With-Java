@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Home"
+        android:id="@+id/homeItemId"
+        android:icon="@drawable/home_24px"/>
+    <item android:title="About"
+        android:id="@+id/aboutItemId"
+        android:icon="@drawable/info_24px"/>
+    <item android:title="News"
+        android:id="@+id/newsItemId"
+        android:icon="@drawable/breaking_news_24px" />
+    <item android:title="Search"
+        android:id="@+id/searchItemId"
+        android:icon="@drawable/search_gear_24px"/>
+    <item android:title="Contacts"
+        android:id="@+id/contactsItemId"
+        android:icon="@drawable/contacts_24px"/>
+
+    <item android:title="Logout"
+        android:id="@+id/logoutItemId"
+        android:icon="@drawable/logout_24px"/>
+</menu>
